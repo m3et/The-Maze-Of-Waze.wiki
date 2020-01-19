@@ -1,3 +1,10 @@
+This class represents the game, and graphical user interface.
+
+* ### Reffereal to problems in class implementation:
+* **Control over 3 robots** 
+* **Based on a greedy algorithm**
+* **Robot might get stuck**
+
 ### Parameters:
 * **width, height** - screen parameters.
 * **rangeX, rangeY** - range of node in game.
