@@ -35,6 +35,5 @@ This class represents the game, and graphical user interface.
 * **rescale(double data, double r_min, double r_max, double t_min, double t_max)**- scale a coordinate by given parameters.
 * **rescaleX(double x), rescaleY(double y)** - resolution of x/y with screen setting
 * **setRangeY()** - set the RangeY of the graph Range[minY,maxY]
-* **actionPerformed(ActionEvent e) {
 * **mouseClicked(MouseEvent e)** - avaliable on manual mode, for choosing to robot to be moved.
 * **mouseEntered(MouseEvent e), mouseExited(MouseEvent e), mouseReleased(MouseEvent e)** - mouse methodes.
