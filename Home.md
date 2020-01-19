@@ -9,10 +9,10 @@ The main purpose:
 - Using graphical user interface
 
 ## Project structure and interface
-* [Node]
-* [Edge]
-* [DGraph]
-* [Graph_Algo]
+* [Node] (https://github.com/m3et/Ex2/wiki/Node)
+* [Edge] (https://github.com/m3et/Ex2/wiki/Edge)
+* [DGraph](https://github.com/m3et/Ex2/wiki/DGraph)
+* [Graph_Algo](https://github.com/m3et/Ex2/wiki/Graph_Algo)
 * [Robot]
 * [Fruit]
 * [GameLogic]
