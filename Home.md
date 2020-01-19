@@ -9,12 +9,14 @@ The main purpose:
 - Using graphical user interface
 
 ## Project structure and interface
-* [Node] (https://github.com/m3et/Ex2/wiki/Node)
-* [Edge] (https://github.com/m3et/Ex2/wiki/Edge)
+* [Node](https://github.com/m3et/Ex2/wiki/Node)
+* [Edge](https://github.com/m3et/Ex2/wiki/Edge)
 * [DGraph](https://github.com/m3et/Ex2/wiki/DGraph)
 * [Graph_Algo](https://github.com/m3et/Ex2/wiki/Graph_Algo)
-* [Robot]
-* [Fruit]
-* [GameLogic]
-* [MyGameGui]
-* [KML_Logger]
+* [Robot](https://github.com/m3et/Ex3/wiki/Robot)
+* [Fruit](https://github.com/m3et/Ex3/wiki/Fruit)
+* [GameLogic](https://github.com/m3et/Ex3/wiki/GameLogic)
+* [MyGameGui](https://github.com/m3et/Ex3/wiki/MyGameGUI)
+* [KML_Logger](https://github.com/m3et/Ex3/wiki/KML_Logger)
+
+<img src="https://github.com/m3et/Ex3/blob/master/Screen%20Shot%202020-01-19%20at%2019.46.15.png">
