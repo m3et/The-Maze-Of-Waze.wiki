@@ -1,5 +1,10 @@
 This class represents a game scenario of the game.
 
+* ### Reffereal to problems in class implementation:
+* **Control over 3 robots** 
+* **Based on a greedy algorithm**
+* **Robot might get stuck**
+
 ### Parameters: 
 * **game** - the game 
 * **level** -the level of the game.
