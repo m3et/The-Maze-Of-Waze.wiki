@@ -31,7 +31,7 @@ This class represents the game, and graphical user interface.
 * **addRobotsAuto()** - ask for number of Robots in game and added them to the server using best positioning
 * **getFruits(), getRobots()** - get list of Fruits and Robots in game from server in JSON format and construct.
 * **getMap** - returns path to map Image in utils
-* **getGrade() - returns the current grade in server
+* **getGrade()** - returns the current grade in server
 * **rescale(double data, double r_min, double r_max, double t_min, double t_max)**- scale a coordinate by given parameters.
 * **rescaleX(double x), rescaleY(double y)** - resolution of x/y with screen setting
 * **setRangeY()** - set the RangeY of the graph Range[minY,maxY]
