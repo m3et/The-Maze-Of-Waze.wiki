@@ -1,6 +1,6 @@
 This class represents the methods for the automatic game.
 
-ֿֿֿ### Parameters:
+### Parameters:
 * **graph** - the graph in the game.
 * **algo** - the algorithm graph in the game.
 
