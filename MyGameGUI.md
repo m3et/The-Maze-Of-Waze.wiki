@@ -10,7 +10,7 @@ This class represents the game, and graphical user interface.
 * **initGUI()** - INIT the screen with all menu's and parameters.
 
 ### Methods:
-* **askForLogin** -
+* **askForLogin** - return the Id number of the player
 * **run** - 
 * **paint** -
 * **paint(Graphics g)** - paint the graph.
