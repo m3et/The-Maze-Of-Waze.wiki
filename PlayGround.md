@@ -4,6 +4,7 @@ This class represents a game scenario of the game.
 * **Control over 3 robots** 
 * **Based on a greedy algorithm**
 * **Robot might get stuck**
+* **The highest level we reached in front of the class: 11**
 
 ### Parameters: 
 * **game** - the game 
