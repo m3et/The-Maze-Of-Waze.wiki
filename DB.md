@@ -1,9 +1,5 @@
 This class represents the Data-Base.
 
-### Parameters:
-* **graph** - the graph in the game.
-* **algo** - the algorithm graph in the game.
-
 ### Constructor:
 * **DB()** - initialize a new Fruit from data.
 
